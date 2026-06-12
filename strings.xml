@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Nimbus Link</string>
+    <string name="permission_denied">ካሜራ/ድምፅ ፍቃድ ካልሰጡ ይህ ባህሪ አይሰራም። ከስልክ ቅንብር (Settings) ውስጥ ፍቃድ መስጠት ይቻላል።</string>
+    <string name="copied">ኮድ ተቀዳ</string>
+    <string name="photo_saved">ፎቶ በGallery/NimbusLink ውስጥ ተቀምጧል</string>
+    <string name="monitor_channel_name">Nimbus Monitor</string>
+    <string name="monitor_running_title">Nimbus Link ገባሪ ነው</string>
+    <string name="monitor_running_text">ካሜራ እና ግንኙነት በመስራት ላይ ናቸው</string>
+
+    <string name="lock_set_title">የመጀመሪያ ጊዜ — የ4-ዲጂት PIN ይፍጠሩ</string>
+    <string name="lock_set_subtitle">ይህ PIN አፕሊኬሽኑን ለመክፈት ይጠየቃል</string>
+    <string name="lock_confirm_title">PIN ያረጋግጡ</string>
+    <string name="lock_enter_title">PIN ያስገቡ</string>
+    <string name="lock_save">አስቀምጥ</string>
+    <string name="lock_continue">ግባ</string>
+    <string name="lock_mismatch">PIN አይመሳሰልም፣ ደግመው ይሞክሩ</string>
+    <string name="lock_wrong">የተሳሳተ PIN</string>
+    <string name="lock_pin_hint">• • • •</string>
+    <string name="lock_reset">PIN ረሱ? ለ5 ሰከንድ ይጫኑ ለ Reset</string>
+    <string name="lock_reset_done">PIN ተሰርዟል፣ አዲስ PIN ይፍጠሩ</string>
+</resources>

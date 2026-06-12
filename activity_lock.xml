@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nimbus_bg"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/lockTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/lock_enter_title"
+        android:textColor="#E8EEF3"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/lockSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/lock_set_subtitle"
+        android:textColor="#7C8A99"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <EditText
+        android:id="@+id/pinInput1"
+        android:layout_width="200dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="28dp"
+        android:background="#1B232C"
+        android:textColor="#E8EEF3"
+        android:textColorHint="#7C8A99"
+        android:hint="@string/lock_pin_hint"
+        android:gravity="center"
+        android:textSize="22sp"
+        android:letterSpacing="0.4"
+        android:maxLength="4"
+        android:inputType="numberPassword" />
+
+    <EditText
+        android:id="@+id/pinInput2"
+        android:layout_width="200dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="12dp"
+        android:background="#1B232C"
+        android:textColor="#E8EEF3"
+        android:textColorHint="#7C8A99"
+        android:hint="@string/lock_pin_hint"
+        android:gravity="center"
+        android:textSize="22sp"
+        android:letterSpacing="0.4"
+        android:maxLength="4"
+        android:inputType="numberPassword"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/lockError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#EF5B5B"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/lockButton"
+        android:layout_width="200dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/lock_continue"
+        android:textColor="#1A1300"
+        android:backgroundTint="#F2A33C" />
+
+    <TextView
+        android:id="@+id/lockResetHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/lock_reset"
+        android:textColor="#7C8A99"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:padding="8dp" />
+
+</LinearLayout>
